@@ -1,0 +1,43 @@
+form{
+
+margin-top:25px;
+
+}
+
+form input,
+form textarea,
+form select{
+
+margin-bottom:18px;
+
+}
+
+textarea{
+
+height:120px;
+
+resize:none;
+
+}
+
+button{
+
+background:#2563eb;
+
+color:white;
+
+padding:12px 20px;
+
+border:none;
+
+border-radius:6px;
+
+font-size:16px;
+
+}
+
+button:hover{
+
+background:#1d4ed8;
+
+}

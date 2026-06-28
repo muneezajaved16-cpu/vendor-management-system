@@ -1,0 +1,41 @@
+table{
+
+width:100%;
+
+border-collapse:collapse;
+
+margin-top:20px;
+
+background:white;
+
+}
+
+table th{
+
+background:#2563eb;
+
+color:white;
+
+padding:12px;
+
+}
+
+table td{
+
+padding:12px;
+
+border:1px solid #ddd;
+
+}
+
+table tr:nth-child(even){
+
+background:#f9f9f9;
+
+}
+
+table tr:hover{
+
+background:#eef5ff;
+
+}

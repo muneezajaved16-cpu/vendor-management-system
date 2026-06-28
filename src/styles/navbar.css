@@ -1,0 +1,33 @@
+.navbar{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+background:white;
+
+padding:18px 25px;
+
+box-shadow:0 3px 10px rgba(0,0,0,.08);
+
+}
+
+.profile{
+
+display:flex;
+
+align-items:center;
+
+gap:10px;
+
+}
+
+.profile img{
+
+width:45px;
+
+height:45px;
+
+border-radius:50%;
+
+}
